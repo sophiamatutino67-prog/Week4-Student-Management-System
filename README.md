@@ -31,3 +31,5 @@ A C# Windows Forms CRUD Application using SQL Server LocalDB.
 6. Build and run the application.
 
 **Note:** This project uses Windows Authentication with SQL Server LocalDB.
+
+### Release Notes v1.0.0.1 - Verified ClickOnce deployment and automatic form reset.
